@@ -1,0 +1,8 @@
+[
+  {"id":"R1","pattern":"ERROR","label":"error_line","severity":"high"},
+  {"id":"R2","pattern":"timeout","label":"timeout","severity":"medium"},
+  {"id":"R3","pattern":"authentication failed","label":"auth_failure","severity":"high"},
+  {"id":"R4","pattern":"user\\d+","label":"user_id","severity":"low"},
+  {"id":"R5","pattern":"ERROR.*timeout","label":"error_timeout","severity":"high"}
+]
+

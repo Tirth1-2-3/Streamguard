@@ -1,0 +1,2 @@
+/usr/bin/ar qc libstreamguard.a CMakeFiles/streamguard.dir/src/ast.cpp.o CMakeFiles/streamguard.dir/src/engine.cpp.o CMakeFiles/streamguard.dir/src/errors.cpp.o CMakeFiles/streamguard.dir/src/lexer.cpp.o CMakeFiles/streamguard.dir/src/nfa.cpp.o CMakeFiles/streamguard.dir/src/parser.cpp.o CMakeFiles/streamguard.dir/src/rules.cpp.o
+/usr/bin/ranlib libstreamguard.a

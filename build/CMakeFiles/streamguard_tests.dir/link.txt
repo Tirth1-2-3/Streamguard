@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/streamguard_tests.dir/tests/test_main.cpp.o -o streamguard_tests  libstreamguard.a

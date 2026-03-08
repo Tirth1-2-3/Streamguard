@@ -1,0 +1,19 @@
+Start testing: Mar 07 15:30 IST
+----------------------------------------------------------
+1/1 Testing: streamguard_tests
+1/1 Test: streamguard_tests
+Command: "/Users/tirth/Desktop/StreamGuard/build/streamguard_tests"
+Directory: /Users/tirth/Desktop/StreamGuard/build
+"streamguard_tests" start time: Mar 07 15:30 IST
+Output:
+----------------------------------------------------------
+passed 11 tests
+<end of output>
+Test time =   0.99 sec
+----------------------------------------------------------
+Test Passed.
+"streamguard_tests" end time: Mar 07 15:30 IST
+"streamguard_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Mar 07 15:30 IST
